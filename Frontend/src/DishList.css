@@ -1,0 +1,168 @@
+.dish-page {
+  min-height: 100vh;
+  background: #fff9f3;
+  color: #29251f;
+  padding: 24px 6%;
+}
+
+.dish-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dish-brand {
+  font-size: 24px;
+  font-weight: 700;
+  color: #d46b43;
+}
+
+.dish-back {
+  background: white;
+  border: 1px solid #ead9ce;
+  border-radius: 25px;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+.dish-heading {
+  text-align: center;
+  padding: 45px 10px;
+}
+
+.dish-step {
+  color: #d46b43;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.dish-heading h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  margin: 12px 0;
+}
+
+.dish-preferences,
+.dish-flavours {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.dish-preferences span,
+.dish-flavours span {
+  background: #f5efe5;
+  border-radius: 20px;
+  padding: 7px 13px;
+  font-size: 12px;
+}
+
+.dish-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.dish-card {
+  background: white;
+  border: 1px solid #f0e5dc;
+  border-radius: 22px;
+  overflow: hidden;
+  text-align: left;
+  cursor: pointer;
+  padding: 0;
+  color: inherit;
+  box-shadow: 0 8px 25px #553b2010;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.dish-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px #553b2020;
+}
+
+.dish-image {
+  height: 240px;
+  position: relative;
+  background: #f0e6d4;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.dish-placeholder {
+  font-size: 50px;
+}
+
+.dish-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dish-spice {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 8px 12px;
+  background: white;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.dish-content {
+  padding: 22px;
+}
+
+.dish-cuisine {
+  color: #d46b43;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.dish-content h2 {
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.dish-content p {
+  color: #70675d;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.dish-flavours {
+  justify-content: flex-start;
+}
+
+.dish-explore {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #d46b43;
+  font-weight: 600;
+  margin-top: 22px;
+}
+
+.dish-empty,
+.dish-footer {
+  text-align: center;
+  padding: 40px 16px;
+  color: #70675d;
+}
+
+@media (max-width: 600px) {
+  .dish-page {
+    padding: 16px;
+  }
+
+  .dish-grid {
+    grid-template-columns: 1fr;
+  }
+}

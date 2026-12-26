@@ -1,0 +1,47 @@
+# Only publish the actual project folders
+/*
+!/.gitignore
+!/README.md
+!/Frontend/
+!/Backend/
+!/ai service/
+
+# Dependencies and build outputs
+node_modules/
+dist/
+target/
+build/
+.venv*/
+venv*/
+__pycache__/
+*.pyc
+*.class
+
+# Private configuration and credentials
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+*.pem
+*.key
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files and backups
+*.log
+*.zip
+*.bak
+*.backup
+*.tmp
+image-batch-backup-*/
+assistant-layout-backup-*/
+image-review-*.html
+
+# Editor settings
+.vscode/
+.idea/
+*.backup-*
